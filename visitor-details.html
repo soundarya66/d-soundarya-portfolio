@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Visitor details guestbook saved with localStorage.">
+  <title>Visitor Details | D Soundarya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="D Soundarya Portfolio Home">
+        <span class="brand-monogram">DS</span>
+        <span class="brand-text">
+          <span class="brand-name">D Soundarya</span>
+          <span class="brand-sub">B.E. CSE &bull; 5th Sem</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+      <nav id="primaryNav" class="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="education.html" class="nav-link">Education</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="journey.html" class="nav-link">Journey</a></li>
+          <li><a href="personal-details.html" class="nav-link">Personal</a></li>
+          <li><a href="visitor-details.html" class="nav-link active" aria-current="page">Visitors</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Guestbook</span>
+        <h1>Visitor Details</h1>
+        <p>Leave your name, email, and message. Submitted entries are saved directly in your browser using <code>localStorage</code>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <article class="card card-accent">
+          <h2>Submit Your Details</h2>
+          <form id="visitorForm" novalidate>
+            <div class="form-group">
+              <label for="visitorName">Name</label>
+              <input type="text" id="visitorName" name="name" class="form-control" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label for="visitorEmail">Email</label>
+              <input type="email" id="visitorEmail" name="email" class="form-control" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="visitorMessage">Message</label>
+              <textarea id="visitorMessage" name="message" class="form-control" placeholder="Write your message or feedback..." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" id="submitVisitorBtn" class="btn btn-gold">Submit Details</button>
+              <button type="button" id="clearEntriesBtn" class="btn btn-danger-outline">Clear Entries</button>
+            </div>
+            <div id="visitorStatus" class="status-message" role="status" aria-live="polite"></div>
+          </form>
+        </article>
+
+        <div>
+          <div class="entries-header">
+            <h2 style="margin:0;">Submitted Entries</h2>
+            <span id="entryCount" class="badge badge-confirmed">0 Entries</span>
+          </div>
+          <div id="visitorEntriesList" aria-live="polite">
+            <div class="empty-state">
+              <p style="margin:0;">No visitor entries yet. Submit the form to leave a note.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <span class="brand-monogram">DS</span>
+          <div>
+            <h3>D Soundarya</h3>
+            <p>B.E. Computer Science &amp; Engineering &middot; 5th Semester<br>Rajeev Institute of Technology, Hassan</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Portfolio Pages</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Explore More</h4>
+        <ul class="footer-links">
+          <li><a href="journey.html">Learning Journey</a></li>
+          <li><a href="personal-details.html">Personal Details</a></li>
+          <li><a href="visitor-details.html">Visitor Details</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> D Soundarya &middot; Student Portfolio &middot; Built with HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <button type="button" class="back-to-top" id="backToTop" aria-label="Scroll back to top">&uarr; Top</button>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

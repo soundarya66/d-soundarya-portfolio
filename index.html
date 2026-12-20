@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student portfolio website of D Soundarya, B.E. CSE 5th Semester at Rajeev Institute of Technology, Hassan.">
+  <title>Home | D Soundarya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="D Soundarya Portfolio Home">
+        <span class="brand-monogram">DS</span>
+        <span class="brand-text">
+          <span class="brand-name">D Soundarya</span>
+          <span class="brand-sub">B.E. CSE &bull; 5th Sem</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primaryNav">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+      <nav id="primaryNav" class="primary-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="education.html" class="nav-link">Education</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="journey.html" class="nav-link">Journey</a></li>
+          <li><a href="personal-details.html" class="nav-link">Personal</a></li>
+          <li><a href="visitor-details.html" class="nav-link">Visitors</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Welcome to My Student Portfolio</span>
+          <h1>D Soundarya</h1>
+          <p class="hero-lead">
+            B.E. Computer Science and Engineering student (5th Semester) at
+            <strong>Rajeev Institute of Technology, Hassan</strong>. Passionate about
+            Web Development, Artificial Intelligence, and building helpful Student Applications.
+          </p>
+          <div class="hero-actions">
+            <a href="about.html" class="btn btn-gold">About Me</a>
+            <a href="projects.html" class="btn btn-outline-light">Explore Projects</a>
+            <a href="resume.html" class="btn btn-outline-light">View Resume</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Student profile summary">
+          <h3>Student Profile Summary</h3>
+          <ul class="quick-facts">
+            <li><strong>Name</strong> D Soundarya</li>
+            <li><strong>Course</strong> B.E. Computer Science and Engineering</li>
+            <li><strong>College</strong> Rajeev Institute of Technology, Hassan</li>
+            <li><strong>Current Semester</strong> 5th Semester</li>
+            <li><strong>Technical Skills</strong> HTML, CSS, JavaScript &amp; Basic Python</li>
+            <li><strong>Languages</strong> Kannada, English &amp; Telugu (basic understanding)</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Portfolio Sections</span>
+          <h2>Navigate All 10 Pages</h2>
+          <p>Every navigation menu item opens its own dedicated HTML page with consistent design and responsive layout.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card card-accent reveal-item">
+            <h3>About Me</h3>
+            <p>Personal introduction, academic background, interests, and career goals as a CSE student.</p>
+            <a href="about.html" class="btn btn-royal">Open About</a>
+          </article>
+          <article class="card card-royal reveal-item">
+            <h3>Projects (7)</h3>
+            <p>Explore StudyMate AI, DefenceCareer AI, GlowCare AI, and four web &amp; campus student projects.</p>
+            <a href="projects.html" class="btn btn-royal">View Projects</a>
+          </article>
+          <article class="card card-accent reveal-item">
+            <h3>Skills &amp; Strengths</h3>
+            <p>Clear view of confirmed technical skills alongside general learning and professional strengths.</p>
+            <a href="skills.html" class="btn btn-royal">View Skills</a>
+          </article>
+          <article class="card card-royal reveal-item">
+            <h3>Printable Resume</h3>
+            <p>Structured student resume with a working Print / Save as PDF button and honest placeholders.</p>
+            <a href="resume.html" class="btn btn-royal">Open Resume</a>
+          </article>
+          <article class="card card-accent reveal-item">
+            <h3>Education &amp; Journey</h3>
+            <p>My B.E. studies at RIT Hassan, web development learning path, and future goals.</p>
+            <a href="education.html" class="btn btn-royal">View Education</a>
+          </article>
+          <article class="card card-royal reveal-item">
+            <h3>Visitor Guestbook</h3>
+            <p>Submit your name, email, and message—saved locally in your browser using <code>localStorage</code>.</p>
+            <a href="visitor-details.html" class="btn btn-royal">Sign Guestbook</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <span class="brand-monogram">DS</span>
+          <div>
+            <h3>D Soundarya</h3>
+            <p>B.E. Computer Science &amp; Engineering &middot; 5th Semester<br>Rajeev Institute of Technology, Hassan</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Portfolio Pages</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Explore More</h4>
+        <ul class="footer-links">
+          <li><a href="journey.html">Learning Journey</a></li>
+          <li><a href="personal-details.html">Personal Details</a></li>
+          <li><a href="visitor-details.html">Visitor Details</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> D Soundarya &middot; Student Portfolio &middot; Built with HTML5, CSS3, JavaScript &amp; jQuery.</p>
+      <button type="button" class="back-to-top" id="backToTop" aria-label="Scroll back to top">&uarr; Top</button>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
